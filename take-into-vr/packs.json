@@ -1,0 +1,209 @@
+{
+ "module": "M/J Visual Art 2",
+ "note": "Every Artstor and public-domain artwork the course shows, by module. Logos, diagrams, NASA photos and CC-licensed photos are left out.",
+ "look": {
+  "accent": "#0E1C42",
+  "paper": "#F6F7FA",
+  "ink": "#0E1C42",
+  "muted": "#5d6883",
+  "font": "'Segoe UI', Arial, sans-serif"
+ },
+ "lessons": [
+  {
+   "page": "m09-instructional-page.html",
+   "heading": "Module 9",
+   "title": "M/J Visual Art 2 — Module 09 Instructional Page",
+   "folder": "Module 09 - Digital Art and AI (Art Through Time)",
+   "activities": [
+    {
+     "name": "Vincent van Gogh, The Starry Night",
+     "folder": "Vincent van Gogh, The Starry Night",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "#2",
+       "label": "The Starry Night",
+       "caption": "Vincent van Gogh, The Starry Night, 1889 A.D. Public domain."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "m10-instructional-page.html",
+   "heading": "Module 10",
+   "title": "M/J Visual Art 2 — Module 10 Instructional Page",
+   "folder": "Module 10 - Impressionism (Monet)",
+   "activities": [
+    {
+     "name": "M/J Visual Art 2 — Module 10 Instructional Page",
+     "folder": "MJ Visual Art 2 Module 10 Instructional",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "#2",
+       "label": "Impression, Sunrise",
+       "caption": "Claude Monet, Impression, Sunrise, 1872 A.D. Public domain."
+      }
+     ]
+    },
+    {
+     "name": "Monet's Haystacks",
+     "folder": "Monet's Haystacks",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "#3",
+       "label": "Haystacks (End of Summer)",
+       "caption": "Claude Monet, Haystacks (End of Summer), 1890-1891 A.D. Public domain. Soft daylight. Cool lavender field, gentle warm hills. The mood is calm and quiet."
+      },
+      {
+       "type": "picture",
+       "img": "#4",
+       "label": "Grainstack (Sunset)",
+       "caption": "Claude Monet, Grainstack (Sunset), 1890-1891 A.D. Public domain."
+      }
+     ]
+    },
+    {
+     "name": "Monet's water gardens",
+     "folder": "Monet's water gardens",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "#5",
+       "label": "Water Lily Pond",
+       "caption": "Claude Monet, Water Lily Pond, 1900 A.D. Public domain."
+      },
+      {
+       "type": "picture",
+       "img": "#6",
+       "label": "Blue Water Lilies",
+       "caption": "Claude Monet, Blue Water Lilies, 1916-1919 A.D. Public domain."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "m11-instructional-page.html",
+   "heading": "Module 11",
+   "title": "M/J Visual Art 2 — Module 11 Instructional Page",
+   "folder": "Module 11 - Post-Impressionism (Van Gogh)",
+   "activities": [
+    {
+     "name": "M/J Visual Art 2 — Module 11 Instructional Page",
+     "folder": "MJ Visual Art 2 Module 11 Instructional",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "#2",
+       "label": "The Starry Night",
+       "caption": "Vincent van Gogh, The Starry Night, 1889 A.D. Public domain."
+      }
+     ]
+    },
+    {
+     "name": "Van Gogh, Wheatfield with Crows",
+     "folder": "Van Gogh, Wheatfield with Crows",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "#3",
+       "label": "Wheatfield with Crows",
+       "caption": "Vincent van Gogh, Wheatfield with Crows, 1890 A.D. Public domain."
+      }
+     ]
+    },
+    {
+     "name": "Van Gogh, The Olive Trees",
+     "folder": "Van Gogh, The Olive Trees",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "#4",
+       "label": "The Olive Trees",
+       "caption": "Vincent van Gogh, The Olive Trees, 1889 A.D. Public domain."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "m15-instructional-page.html",
+   "heading": "Module 15",
+   "title": "M/J Visual Art 2 — Module 15 Instructional Page",
+   "folder": "Module 15 - Fauvism (Matisse)",
+   "activities": [
+    {
+     "name": "Henri Matisse, Woman with a Hat",
+     "folder": "Henri Matisse, Woman with a Hat",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "#2",
+       "label": "Woman with a Hat",
+       "caption": "Henri Matisse, Woman with a Hat, 1905. Public domain (published before 1930)."
+      }
+     ]
+    },
+    {
+     "name": "A landscape: The Sea Seen at Collioure",
+     "folder": "A landscape The Sea Seen at Collioure",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "#3",
+       "label": "The Sea Seen at Collioure",
+       "caption": "Henri Matisse, The Sea Seen at Collioure, 1906. Public domain (published before 1930). An early work: Still Life with Compote From 1899 A.D., before full Fauvism, this tabletop shows a footed bowl (a compote) of fruit, a dark green bottle, and a pink-and-white cup on a yellow-streaked table, all against a dappled pink wall. The color is already warm and lively, hinting at where his bolder choices would go."
+      }
+     ]
+    },
+    {
+     "name": "An early work: Still Life with Compote",
+     "folder": "An early work Still Life with Compote",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "#4",
+       "label": "Still Life with Compote",
+       "caption": "Henri Matisse, Still Life with Compote, 1899. Public domain (published before 1930)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "m16-instructional-page.html",
+   "heading": "Module 16",
+   "title": "M/J Visual Art 2 — Module 16 Instructional Page",
+   "folder": "Module 16 - Expressionism (Munch)",
+   "activities": [
+    {
+     "name": "Edvard Munch, The Scream",
+     "folder": "Edvard Munch, The Scream",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "#2",
+       "label": "The Scream",
+       "caption": "Edvard Munch, The Scream, 1910 A.D. Public domain."
+      }
+     ]
+    },
+    {
+     "name": "Edvard Munch, The Storm",
+     "folder": "Edvard Munch, The Storm",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "#3",
+       "label": "The Storm",
+       "caption": "Edvard Munch, The Storm, 1893 A.D. Public domain."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
